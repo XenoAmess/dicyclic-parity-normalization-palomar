@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [],
+  "theorem_names": [
+    "Dicyclic.Newton.above",
+    "Dicyclic.Newton.step",
+    "Dicyclic.Newton.expansion",
+    "Dicyclic.Cancellation.shift",
+    "Dicyclic.Cancellation.remove",
+    "Dicyclic.Cancellation.collect",
+    "Dicyclic.Cancellation.collapse",
+    "Dicyclic.Cancellation.recurrence",
+    "Dicyclic.Cancellation.odd_zero",
+    "Dicyclic.Cancellation.one_step",
+    "Dicyclic.Cancellation.project",
+    "Dicyclic.Cancellation.weighted_difference",
+    "Dicyclic.Cancellation.parity_transform",
+    "Dicyclic.Diagnostics.even_product",
+    "Dicyclic.Normalization.fall_step",
+    "Dicyclic.Normalization.choose_above",
+    "Dicyclic.Normalization.choose_poch",
+    "Dicyclic.Normalization.step",
+    "Dicyclic.Normalization.pow_square",
+    "Dicyclic.Normalization.triangle",
+    "Dicyclic.Normalization.combine",
+    "Dicyclic.Normalization.product",
+    "Dicyclic.Normalization.summand",
+    "Dicyclic.Normalization.termination",
+    "Dicyclic.Normalization.choose_two",
+    "Dicyclic.Normalization.linear_two",
+    "Dicyclic.Normalization.poch_two",
+    "Dicyclic.Normalization.initial",
+    "Dicyclic.Normalization.specialize_two"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

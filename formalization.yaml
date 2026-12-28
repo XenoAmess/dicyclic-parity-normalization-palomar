@@ -1,0 +1,167 @@
+version: "v0.4"
+project:
+  name: Parity limits for subgroup permutability in generalized dihedral and dicyclic groups
+  description: >-
+    The finite parity identity and the normalization of a terminating
+    basic hypergeometric sum in Section 4 of preprint v3.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Parity limits for subgroup permutability in generalized dihedral and dicyclic groups
+    type: article
+    id: 10.5281/zenodo.25728325
+    location: https://doi.org/10.5281/zenodo.25728325
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v3. This snapshot covers the finite identities in Section 4.
+status:
+  scope: >-
+    Newton expansion, coupled sequences over commutative rings, the two-step
+    recurrence, odd cancellation, the rational even product and the normalized
+    summands with general base Q. Challenge contains statement placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    The normalization uses cleared denominators with supplied inverses of
+    Q to the m and of z. Only the finite summands are compared. Analytic
+    limits and the group results are covered in separate proof snapshots.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Section 4 / Equation (14) / Dicyclic.Newton.above"
+      lean: Dicyclic.Newton.above
+      module: Solution
+      status: proved
+    - source: "Section 4 / Equation (14) / Dicyclic.Newton.step"
+      lean: Dicyclic.Newton.step
+      module: Solution
+      status: proved
+    - source: "Section 4 / Equation (14) / Dicyclic.Newton.expansion"
+      lean: Dicyclic.Newton.expansion
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.shift"
+      lean: Dicyclic.Cancellation.shift
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.remove"
+      lean: Dicyclic.Cancellation.remove
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.collect"
+      lean: Dicyclic.Cancellation.collect
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.collapse"
+      lean: Dicyclic.Cancellation.collapse
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.recurrence"
+      lean: Dicyclic.Cancellation.recurrence
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.odd_zero"
+      lean: Dicyclic.Cancellation.odd_zero
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.one_step"
+      lean: Dicyclic.Cancellation.one_step
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.project"
+      lean: Dicyclic.Cancellation.project
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.weighted_difference"
+      lean: Dicyclic.Cancellation.weighted_difference
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 / Dicyclic.Cancellation.parity_transform"
+      lean: Dicyclic.Cancellation.parity_transform
+      module: Solution
+      status: proved
+    - source: "Section 4 / Even product / Dicyclic.Diagnostics.even_product"
+      lean: Dicyclic.Diagnostics.even_product
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.fall_step"
+      lean: Dicyclic.Normalization.fall_step
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.choose_above"
+      lean: Dicyclic.Normalization.choose_above
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.choose_poch"
+      lean: Dicyclic.Normalization.choose_poch
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.step"
+      lean: Dicyclic.Normalization.step
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.pow_square"
+      lean: Dicyclic.Normalization.pow_square
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.triangle"
+      lean: Dicyclic.Normalization.triangle
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.combine"
+      lean: Dicyclic.Normalization.combine
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.product"
+      lean: Dicyclic.Normalization.product
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.summand"
+      lean: Dicyclic.Normalization.summand
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.termination"
+      lean: Dicyclic.Normalization.termination
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.choose_two"
+      lean: Dicyclic.Normalization.choose_two
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.linear_two"
+      lean: Dicyclic.Normalization.linear_two
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.poch_two"
+      lean: Dicyclic.Normalization.poch_two
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.initial"
+      lean: Dicyclic.Normalization.initial
+      module: Solution
+      status: proved
+    - source: "Section 4 / Lemma 4.2 and terminating summands / Dicyclic.Normalization.specialize_two"
+      lean: Dicyclic.Normalization.specialize_two
+      module: Solution
+      status: proved
